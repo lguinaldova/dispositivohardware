@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AS-Gloves: Guantes Sensores para Coches Autónomos</title>
+    <link rel="stylesheet" href="./css/estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Un Vistazo al Futuro: Guantes Sensores para Coches Autónomos</h1>
+        <img src="./img/guante Sensor.jpeg" alt="Guantes sensores AS-Gloves">
+        <nav>
+            <ul>
+                <li><a href="#introduccion">Introducción</a></li>
+                <li><a href="#beneficios">Beneficios</a></li>
+                <li><a href="#evolucion">Evolución</a></li>
+                <li><a href="#ejemplo">Ejemplo</a></li>
+                <li><a href="#importancia">Importancia</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="introduccion">
+
+            <h2>Introducción: ¿De qué trata este proyecto?</h2>
+            <p>Este trabajo habla sobre un dispositivo de hardware muy moderno y recién publicado en enero de 2025: los Guantes de Sensado Integral (AS-Gloves). Estos guantes forman parte del sistema ITAS (Sistema Inteligente de Asistencia a la Toma de Control), creado para mejorar la seguridad en los coches autónomos de Nivel 3, es decir, aquellos que pueden conducirse solos en ciertas situaciones, pero que todavía necesitan que el conductor esté atento.</p>
+
+            <div class="tarjeta problema">
+                <h3>El Problema: Un tiempo fijo que puede ser peligroso</h3>
+                <p>En los vehículos autónomos de nivel 3, el coche puede conducirse solo, permitiendo al conductor realizar distracciones o comportamientos no relacionados con la conducción, como usar el teléfono o beber agua. Si surge una emergencia, el coche pide al conductor que retome el control dentro de un tiempo determinado (llamado TOTB).</p>
+                <p>El gran problema  es que este tiempo suele ser fijo. Este tiempo fijo es un riesgo  ya que no tiene en cuenta el grado real de distracción que tiene el conductor en ese momento, lo que podria estra poniendo en risgo su seguridad.</p>
+            </div>
+
+            <div class="tarjeta solucion">
+                <h3>La Solución: Guantes inteligentes que detectan distracciones</h3>
+                <p>El sistema ITAS propone una solución dinámica y personalizada, gracias a los AS-Gloves, que hacen de "traductores" entre el conductor y el coche:</p>
+                <ul>
+                    <li>El guante como traductor: Los guantes estan equipados con  sensores flexibles llamados F-TENGs, capaces de detectar los movimientos de las manos y cómo interactúan con objetos (botellas, móviles, etc.).</li>
+                    <li>Movimiento convertido en datos: Cada vez que el conductor se mueve o se distrae, los guantes generan señales eléctricas que representan esos movimientos.</li>
+                    <li>Análisis con IA: Esas señales se envían a un módulo de Inteligencia Artificial dentro del coche, que identifica qué está haciendo el conductor en tiempo real.</li>
+                    <li>Tiempo de reacción ajustado: Según la distracción detectada, el sistema ajusta el tiempo de aviso (TOTB) que el conductor necesita para reaccionar con seguridad.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="beneficios">
+            <h2>Beneficios del sistema ITAS</h2>
+            <p>Los AS-Gloves y el sistema ITAS ofrecen ventajas claras:</p>
+            
+            <div class="beneficio">
+                <h3>Más Seguridad</h3>
+                <p>Ajustan el aviso de emergencia al tiempo real que el conductor necesita, haciendo más segura la toma de control.</p>
+            </div>
+
+            <div class="beneficio">
+                <h3>Reconocimiento Preciso</h3>
+                <p>La IA identifica las distracciones con una precisión del 94,72%.</p>
+            </div>
+
+            <div class="beneficio">
+                <h3>Comodidad y Eficiencia</h3>
+                <p>Los sensores F-TENGs son ligeros, elásticos, cómodos y de bajo consumo energético.</p>
+            </div>
+
+            <div class="beneficio">
+                <h3>Detección Completa</h3>
+                <p>Los guantes capturan tres tipos de movimientos:</p>
+                <ul>
+                    <li>Flexión de los dedos</li>
+                    <li>Movimientos con las yemas</li>
+                    <li>Movimientos con la palma</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="evolucion">
+            <h2>Evolución: ¿Qué mejora este invento?</h2>
+            <p>Los AS-Gloves mejoran significativamente las tecnologías anteriores porque superan las limitaciones de los métodos basados en cámaras, que suelen fallar por la luz, las vibraciones del vehículo, los objetos que bloquean la visión y los problemas de privacidad; en cambio, sus sensores triboeléctricos F-TENGs no dependen del entorno visual y ofrecen una opción más segura y privada. Asimismo, los dispositivos fisiológicos como ECG o EEG resultan incómodos, generan interferencias y no identifican adecuadamente la variedad de distracciones manuales, mientras que los AS-Gloves son flexibles, cómodos, de bajo consumo y se enfocan directamente en las manos, permitiendo reconocer con precisión una amplia gama de comportamientos del conductor.</p>
+        </section>
+
+        <section id="ejemplo">
+            <h2>Ejemplo práctico: ¡El coche sabe que tienes sed!</h2>
+            <p>Así funciona el sistema paso a paso:</p>
+            
+            <div class="paso">
+                <h3>1. Movimiento detectado</h3>
+                <p>El conductor toma una botella para beber.</p>
+            </div>
+
+            <div class="paso">
+                <h3>2. Señal eléctrica</h3>
+                <p>Los sensores del guante generan una señal eléctrica que representa ese movimiento.</p>
+            </div>
+
+            <div class="paso">
+                <h3>3. Interpretación con IA</h3>
+                <p>El sistema de IA (basado en un modelo llamado TCNN-LSTM) analiza la señal y detecta: "El conductor está bebiendo."</p>
+            </div>
+
+            <div class="paso">
+                <h3>4. Ajuste del tiempo</h3>
+                <p>El coche sabe que, en ese caso, el conductor necesita más tiempo para reaccionar, por ejemplo, 9 segundos.</p>
+            </div>
+
+            <div class="paso">
+                <h3>5. Respuesta segura</h3>
+                <p>Si ocurre una emergencia, el coche avisa 9 segundos antes, para que el conductor pueda recuperar el control sin peligro.</p>
+            </div>
+        </section>
+
+        <section id="importancia">
+            <h2>Importancia en la Interacción Persona–Ordenador (IPO)</h2>
+            <p>Este dispositivo representa un gran avance en la interacción entre humanos y máquinas, especialmente en el ámbito de los coches inteligentes.</p>
+            <p>Los AS-Gloves permiten que el coche entienda el comportamiento del conductor a través del tacto y el movimiento, transformando acciones humanas en datos digitales que la IA puede interpretar.</p>
+            <p>Además, con cada acción, la IA conocerá mejor a la persona que lleva puesto los guantes, pudiendo dar repuestas mucho mas precisas y personalizadas.</p>
+            <p>Gracias a esto, el sistema puede adaptarse a cada conductor y situación, evitando los riesgos de los sistemas con tiempos fijos.</p>
+        </section>
+
+        <section id="fuentes">
+            <h2>Fuentes y más información</h2>
+            <dl>
+                <dt>Título del artículo</dt>
+                <dd>Triboelectric sensor gloves for real-time behavior identification and takeover time adjustment in conditionally automated vehicles</dd>
+                
+                <dt>Fecha de publicación</dt>
+                <dd>27 de enero de 2025</dd>
+                
+                <dt>Enlace de la fuente</dt>
+                <dd><a href="https://doi.org/10.1038/s41467-025-56169-2">https://doi.org/10.1038/s41467-025-56169-2</a></dd>
+            </dl>
+        </section>
+    </main>
+
+    <footer>
+        <p>Proyecto de dispositivo hadware - 2025</p>
+        <p>Realizado por Lucia Guinaldo Valle</p>
+    </footer>
+</body>
+</html>
